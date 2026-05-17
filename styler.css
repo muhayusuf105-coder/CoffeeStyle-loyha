@@ -38,10 +38,15 @@ body {
     text-align: center;
 }
 
+.header-shop {
+    padding-right: 5px;
+}
+
 .headeri-nav-icon {
     align-items: center;
     display: flex;
 }
+
 
 .header-lin {
     cursor: pointer;
@@ -165,10 +170,10 @@ body {
     align-items: center;
     width: 658px;
     margin-left: 200px;
-height: 262px;
-left: 141px;
-opacity: 1;
-  
+    height: 262px;
+    left: 141px;
+    opacity: 1;
+
 }
 
 .kofe-p {
@@ -198,7 +203,7 @@ opacity: 1;
 .gree {
     width: 133px;
     height: 2px;
-        margin-left: 265px;
+    margin-left: 265px;
     opacity: 1;
     color: #A25F4B33;
     margin-bottom: 100px;
@@ -217,7 +222,7 @@ opacity: 1;
     letter-spacing: 2px;
     text-align: center;
     text-transform: uppercase;
- 
+
 
 }
 
@@ -227,112 +232,224 @@ opacity: 1;
     left: 10px;
     opacity: 1;
 }
-.box-title{
+
+.box-title {
     padding-top: 35px;
     font-family: "Karla";
-font-weight: 400;
-font-style: "Regular";
-font-size: 20px;
-line-height: 30px;
-letter-spacing: 0%;
-padding-left: 134px;
-padding-bottom: 5px;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    padding-left: 134px;
+    padding-bottom: 5px;
 }
-.box-text{
+
+.box-text {
     font-family: "Karla";
-font-weight: 400;
-font-style: "Regular";
-font-size: 16px;
-line-height: 28px;
-letter-spacing: 0%;
-padding-left: 196px;
-color: #1D1F2EB2;
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    padding-left: 196px;
+    color: #1D1F2EB2;
 
 }
-.wrapper-cards-2{
+
+.wrapper-cards-2 {
     padding-left: 80px;
     margin-top: 200px;
-  gap: 10px;
-    display: flex;
-}
-.box-pe{
-    font-family: "Karla";
-font-weight: 400;
-font-style: "Regular";
-font-size: 12px;
-line-height: 18px;
-letter-spacing: 2px;
-text-align: center;
-text-transform: uppercase;
-
-    padding-top: 100px;
-    padding-bottom: 100px;
-}
-.kofe-ter{
-    padding-left: 78px;
-    display: flex;
-}
-.wrap-card{
-    width: 316px;
-height: 497px;
-left: 4.8px;
-opacity: 1;
-}
-.kofe-title{
-    font-family: "Karla";
-font-weight: 400;
-font-style: "Regular";
-font-size: 20px;
-line-height: 30px;
-letter-spacing: 0%;
-text-align: center;
-padding-bottom: 5px;
-padding-top: 35px;
-}
-.kofe-subtext{
-padding-left: 10px;
-}
-.kofe-text{
-    font-family: "Karla";
-font-weight: 400;
-font-style: "Regular";
-font-size: 19px;
-color: #A25F4B;
-line-height: 32px;
-letter-spacing: 0%;
-text-align: center;
-
-}
-.kofe-subtext{
-    font-family: "Karla";
-font-weight: 400;
-font-style: "Regular";
-font-size: 16px;
-color: #1D1F2E66;
-line-height: 28px;
-letter-spacing: 0%;
-text-align: center;
-text-decoration: line-through;
-
-}
-.wrap-card{
-       padding-left: 80px;
     gap: 10px;
     display: flex;
 }
-.kofe-subtextt{
-    color: #1D1F2EB2;
-}
-.card-img1{
-    width: 300px;
-height: 380px;
-left: 8.41px;
-opacity: 1;
 
-}
-.heaa-t{
+.box-pe {
+    font-family: "Karla";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+
     padding-top: 100px;
     padding-bottom: 100px;
+}
+
+.kofe-ter {
+    padding-left: 78px;
+    display: flex;
+}
+
+.wrap-card {
+    width: 316px;
+    height: 497px;
+    left: 4.8px;
+    opacity: 1;
+}
+
+.kofe-title {
+    font-family: "Karla";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    padding-bottom: 5px;
+    padding-top: 35px;
+}
+
+.kofe-subtext {
+    padding-left: 10px;
+}
+
+.kofe-text {
+    font-family: "Karla";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 19px;
+    color: #A25F4B;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.kofe-subtext {
+    font-family: "Karla";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 16px;
+    color: #1D1F2E66;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration: line-through;
+
+}
+
+.wrap-card {
+    padding-left: 80px;
+    gap: 10px;
+    display: flex;
+}
+
+.kofe-subtextt {
+    color: #1D1F2EB2;
+}
+
+.card-img1 {
+    width: 300px;
+    height: 380px;
+    left: 8.41px;
+    opacity: 1;
+
+}
+
+.heaa-t {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    font-family: "Karla";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+
+.dd-card {
+    padding-left: 70px;
+    display: flex;
+}
+
+.ed-wra {
+    padding-left: 20px;
+}
+
+.ed-wraq {
+    width: 160px;
+    height: 130px;
+    opacity: 1;
+    padding-top: 20px;
+}
+.wrapp-r{
+    display: flex;
+}
+.wer-w{
+padding-left: 80px;
+}
+.hea-p{
+    padding-bottom: 14px;
+    margin-top: -140px;
+    font-family: "Karla";
+font-weight: 400;
+font-style: "Regular";
+font-size: 12px;
+line-height: 18px;
+letter-spacing: 2px;
+text-transform: uppercase;
+
+}
+.hea-t{
+    padding-bottom: 15px;
+    width: 237px;
+    font-family: "Karla";
+font-weight: 400;
+font-style: "Regular";
+font-size: 36px;
+line-height: 50px;
+letter-spacing: 0%;
+
+}
+.heaw-text{
+    color: #1D1F2EB2;
+    width: 353px;
+    font-family: "Karla";
+font-weight: 400;
+font-style: "Regular";
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+
+}
+.hea-btn{
+    margin-top: 34px;
+    width: 173px;
+height: 35px;
+background-color: #1D1F2E;
+opacity: 1;
+top: -9px;
+display: flex;
+justify-content: center;
+
+}
+.hea-button{
+    text-align: center;
+    color: white;
+}
+.hea-btn:hover{
+    background-color: #242d70;
+}
+.sall{
+    background-size: cover;
+    background-position: center;
+/* margin-left: 50px; */
+    margin-top: 130px;
+    width: 1521px;
+height: 340px;
+background-image: url(img/section-bagcroundimg.png);
+opacity: 1;
+top: 4346px;
+
+}
+.end-t{
+    padding: 100px 100px;
     font-family: "Karla";
 font-weight: 400;
 font-style: "Regular";
@@ -342,6 +459,209 @@ letter-spacing: 2px;
 text-align: center;
 text-transform: uppercase;
 
+}
+.end-cards{
+    width: 300px;
+height: 553px;
+opacity: 1;
+top: 2px;
+left: 10px;
+
+}
+.end-title{
+    font-family: "Karla";
+font-weight: 400;
+font-style: "Regular";
+font-size: 20px;
+line-height: 32px;
+letter-spacing: 0%;
+padding-bottom: 10px;
+    padding-top: 30px;
+}
+.end-text{
+    font-family: "Karla";
+font-weight: 400;
+font-style: "Regular";
+font-size: 16px;
+color: #1D1F2EB2;
+line-height: 28px;
+letter-spacing: 0%;
+padding-bottom: 16px;
+}
+.end--subtext{
+    font-family: "Karla";
+font-weight: 400;
+font-style: "Regular";
+font-size: 12px;
+line-height: 18px;
+letter-spacing: 2px;
+text-transform: uppercase;
+
+}
+.end-wrapper{
+    padding-left: 70px;
+    gap: 20px;
+    display: flex;
+}
+.yangiliklar-bolimi {
+    margin-top: 100px;
+    background-color: #1d1f2c;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.konteyner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.kichik-sarlavha {
+    color: #a3a5b3;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.asosiy-sarlavha {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: normal;
+    margin: 0 0 35px 0;
+}
+
+.obuna-formasi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.kiritish-maydoni {
+    background-color: transparent;
+    border: 1px solid #333647;
+    color: #ffffff;
+    padding: 15px 20px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    width: 100%;
+    max-width: 350px;
+    outline: none;
+    box-sizing: border-box;
+}
+.tugma {
+    background-color: #ffffff;
+    color: #1d1f2c;
+    border: none;
+    padding: 15px 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-transform: uppercase;
+    box-sizing: border-box;
+}
+
+.tugma:hover {
+    background-color: #e6e6e6;
+}
+.sayt-footeri {
+    background-color: #ffffff;
+    padding: 80px 20px;
+    font-family: sans-serif;
+    border-bottom: 4px solid #1e88e5;
+}
+
+.footer-konteyner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-ustun {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brend-ustuni {
+    flex: 1.5;
+}
+
+.brend-nomi {
+    font-size: 20px;
+    color: #1d1f2c;
+    margin: 0 0 20px 0;
+    font-weight: bold;
+}
+
+.brend-matni {
+    font-size: 14px;
+    color: #7e808c;
+    line-height: 1.6;
+    margin: 0 0 60px 0;
+    max-width: 280px;
+}
+
+.mualliflik-huquqi {
+    font-size: 12px;
+    color: #bcbdd0;
+    margin-top: auto;
+}
+
+.ustun-sarlavhasi {
+    font-size: 12px;
+    color: #1d1f2c;
+    letter-spacing: 1.5px;
+    margin: 0 0 25px 0;
+    font-weight: bold;
+}
+
+.footer-havolalari {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-havolalari li {
+    margin-bottom: 15px;
+}
+
+.footer-havolalari a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #7e808c;
+    transition: color 0.2s ease;
+}
+
+.footer-havolalari a:hover {
+    color: #1d1f2c;
+}
+
+.aloqa-matni {
+    font-size: 14px;
+    color: #7e808c;
+    margin: 0 0 20px 0;
+}
+
+.elektron-pochta {
+    font-size: 22px;
+    color: #1d1f2c;
+    text-decoration: none;
+    margin-bottom: 40px;
+    word-break: break-all;
+}
+
+.platforma-matni {
+    font-size: 12px;
+    color: #bcbdd0;
+    margin-top: auto;
 }
 
 
